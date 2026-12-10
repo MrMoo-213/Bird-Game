@@ -16,9 +16,9 @@ BULLET_SPEED = 20
 ENEMY_SPEED = 5      # Faster enemy speed
 RELOAD_SPEED = 1     # Milliseconds between shots
 BULLET_LIFETIME = 1000 # Bullet lifetime in milliseconds
-APP_ICON_PATH = r"C:\Users\jakep\Downloads\Bird\Bird.png"
-PLAYER_IMAGE_PATH = r"C:\Users\jakep\Downloads\Bird\Bird.png"
-RECORD_FILE = r"C:\Users\jakep\Downloads\Bird\record.bmp"
+APP_ICON_PATH = r"C:\Users\YOURUSERNAME\Downloads\Bird\Bird.png" # YOURUSERNAME should be replaced with your own username (If you don't know your username go to C:\Users and find your profile)
+PLAYER_IMAGE_PATH = r"C:\Users\YOURUSERNAME\Downloads\Bird\Bird.png"
+RECORD_FILE = r"C:\Users\YOURUSERNAME\Downloads\Bird\record.bmp"
 
 class HaloBirdGame:
     def __init__(self):
